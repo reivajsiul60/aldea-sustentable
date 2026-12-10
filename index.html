@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundación Aldea Sustentable — Convocatoria de Cofundadores</title>
+  <style>
+    :root {
+      --bg: #f4f3ef;
+      --card: #ffffff;
+      --text: #1c211e;
+      --muted: #4b5550;
+      --accent: #244734;
+      --accent-dark: #183124;
+      --border: #d7dcd8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    /* BANNER PRINCIPAL: Si luego agregás una imagen 'banner.jpg' en la misma carpeta,
+       descomentá la línea background-image de abajo */
+    header {
+      background-color: var(--accent);
+      /* background-image: linear-gradient(rgba(24, 49, 36, 0.85), rgba(24, 49, 36, 0.85)), url('banner.jpg'); */
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      padding: 56px 20px;
+      border-bottom: 4px solid var(--accent-dark);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #e3ece7;
+      max-width: 760px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 28px;
+      margin: 24px auto;
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .box {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 16px;
+      background: #fafaf8;
+    }
+    .box h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--accent-dark);
+    }
+    .video-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .video-card {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 16px;
+      background: #fafaf8;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .video-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--accent-dark);
+    }
+    .video-card a {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--accent);
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .video-card a:hover {
+      text-decoration: underline;
+    }
+    form label {
+      display: block;
+      font-weight: bold;
+      margin-top: 16px;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+    form input,
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #b8c2bb;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+    form textarea {
+      min-height: 95px;
+      resize: vertical;
+    }
+    button {
+      margin-top: 20px;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: var(--accent-dark);
+    }
+    .nota-form {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 24px 20px 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">Etapa de Pre-Génesis · Convocatoria Cerrada</span>
+      <h1>Fundación Aldea Sustentable — Búsqueda de Cofundadores</h1>
+      <p>
+        Modelo de comunidad autosustentable de escala humana (50 a 150 habitantes),
+        apoyado en infraestructura local e inteligencia artificial offline, bajo la regla
+        base de 6 horas diarias de esfuerzo productivo real y cero asistencialismo.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>1. Principios del Modelo</h2>
+      <p>
+        El proyecto se estructura como una <strong>Fundación sin fines de lucro</strong> en Argentina
+        con blindaje de propósito y <strong>Consejeros Permanentes</strong>. Cada núcleo opera como
+        una célula tipo colmena (50 personas iniciales, crecimiento a 120 y replicación al llegar a 150),
+        combinando trabajo productivo diario de 6 horas con 18 horas libres para desarrollo técnico,
+        educativo y personal.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Perfiles de Cofundador Buscados</h2>
+      <p>
+        Buscamos 2 o 3 cofundadores con historial concreto de ejecución, tolerancia a la exigencia real
+        y plena coincidencia con el marco institucional y la cultura del esfuerzo:
+      </p>
+      <div class="grid">
+        <div class="box">
+          <h3>Agro y Territorio</h3>
+          <p>Experiencia práctica en manejo de suelos, agua, cultivos, producción rural y sustentabilidad física.</p>
+        </div>
+        <div class="box">
+          <h3>Gestión y Finanzas</h3>
+          <p>Capacidad de ordenamiento administrativo, presupuestos, trámites, convenios y logística de recursos.</p>
+        </div>
+        <div class="box">
+          <h3>Factor Humano y Medios</h3>
+          <p>Criterio para evaluación de perfiles, convivencia, resolución de conflictos y articulación audiovisual.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Videos Iniciales (Bitácora y Criterio)</h2>
+      <div class="video-list">
+        <div class="video-card">
+          <div>
+            <h3>Video 1: Modelo Colmena y 6 Horas de Esfuerzo</h3>
+            <p>Por qué el modelo combina ciclo cerrado, autonomía y trabajo real frente al asistencialismo.</p>
+          </div>
+          <!-- REEMPLAZAR href="#" POR EL ENLACE REAL DE YOUTUBE -->
+          <a href="#" target="_blank" rel="noopener">Ver Video 1 en YouTube →</a>
+        </div>
+        <div class="video-card">
+          <div>
+            <h3>Video 2: Soberanía Técnica e IA Local</h3>
+            <p>Cómo operan los nodos locales offline, la energía y la ingeniería aplicada al terreno.</p>
+          </div>
+          <!-- REEMPLAZAR href="#" POR EL ENLACE REAL DE YOUTUBE -->
+          <a href="#" target="_blank" rel="noopener">Ver Video 2 en YouTube →</a>
+        </div>
+        <div class="video-card">
+          <div>
+            <h3>Video 3: Fundación y Filtro de Cofundadores</h3>
+            <p>Blindaje jurídico, roles complementarios y etapas de selección antes de constituir.</p>
+          </div>
+          <!-- REEMPLAZAR href="#" POR EL ENLACE REAL DE YOUTUBE -->
+          <a href="#" target="_blank" rel="noopener">Ver Video 3 en YouTube →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="postulacion">
+      <h2>4. Cuestionario de Pre-Filtro (5 Preguntas)</h2>
+      <p>
+        Completá las respuestas con concreción. Las postulaciones se reciben directamente para revisión
+        inicial antes de coordinar la entrevista de 30 minutos:
+      </p>
+      <!-- REEMPLAZAR TU_ID_FORMSPREE POR EL CÓDIGO QUE TE DA FORMSPREE.IO -->
+      <form action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST">
+        <label for="nombre">Nombre y apellido / Ciudad / Provincia</label>
+        <input id="nombre" name="Nombre_y_Ubicacion" type="text" required />
+
+        <label for="email">Correo electrónico de contacto</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="area">Área principal de aporte práctico</label>
+        <select id="area" name="Area_Principal" required>
+          <option value="">Seleccioná una opción</option>
+          <option value="Agro y Territorio">Agro y Territorio</option>
+          <option value="Gestion y Finanzas">Gestión y Finanzas</option>
+          <option value="Factor Humano y Medios">Factor Humano y Medios</option>
+          <option value="Otro perfil tecnico complementario">Otro perfil técnico complementario</option>
+        </select>
+
+        <label for="p1">1. ¿Qué proyecto, obra o sistema concreto construiste de principio a fin y cuál fue el mayor obstáculo que resolviste?</label>
+        <textarea id="p1" name="P1_Proyecto_y_Obstaculo" required></textarea>
+
+        <label for="p2">2. Cada miembro sostiene su lugar con 6 horas diarias de esfuerzo real sin rentas gratuitas. ¿Cómo ves esta regla y cómo trabajás vos?</label>
+        <textarea id="p2" name="P2_Esfuerzo_6_Horas" required></textarea>
+
+        <label for="p3">3. ¿Qué aporte concreto podés hacer en los primeros 6 meses de constitución de la Fundación?</label>
+        <textarea id="p3" name="P3_Aporte_6_Meses" required></textarea>
+
+        <label for="p4">4. ¿Cómo reaccionás cuando un socio o compañero no cumple lo acordado?</label>
+        <textarea id="p4" name="P4_Incumplimiento_y_Conflicto" required></textarea>
+
+        <label for="p5">5. ¿Qué disponibilidad horaria semanal real y cercanía geográfica tenés hoy para el arranque?</label>
+        <textarea id="p5" name="P5_Disponibilidad_y_Ubicacion" required></textarea>
+
+        <button type="submit">Enviar Postulación</button>
+        <p class="nota-form">Tus datos se utilizan exclusivamente para el proceso de selección de cofundadores.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Fundación Aldea Sustentable (en formación) — Etapa de Pre-Génesis
+  </footer>
+</body>
+</html>
