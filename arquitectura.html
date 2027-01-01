@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arquitectura y Modelo Técnico — Fundación Aldea Sustentable</title>
+  <style>
+    :root {
+      --bg: #f4f3ef;
+      --card: #ffffff;
+      --text: #1c211e;
+      --muted: #4b5550;
+      --accent: #244734;
+      --accent-dark: #183124;
+      --border: #d7dcd8;
+      --quote-bg: #eef2ef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: var(--accent);
+      color: #ffffff;
+      padding: 40px 20px;
+      border-bottom: 4px solid var(--accent-dark);
+    }
+
+    .container { max-width: 900px; margin: 0 auto; }
+
+    .back-link {
+      display: inline-block;
+      color: #cfe0d6;
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .back-link:hover { color: #ffffff; text-decoration: underline; }
+
+    header .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #cfe0d6;
+      margin-bottom: 8px;
+    }
+
+    header h1 { margin: 0 0 12px; font-size: 2rem; line-height: 1.2; }
+    header p { margin: 0; font-size: 1.05rem; color: #e3ece7; max-width: 760px; }
+
+    main { padding: 20px; }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 28px;
+      margin: 22px auto;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--accent-dark); }
+
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .box {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 16px;
+      background: #fafaf8;
+    }
+
+    .nav-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      text-align: center;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover { background: var(--accent-dark); }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-secondary:hover { background: #eef2ef; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 20px 20px 40px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 32px 20px; }
+      header h1 { font-size: 1.65rem; }
+      section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="back-link">← Volver al inicio</a>
+      <div class="eyebrow">Ingeniería, Hábitat y Ciclo Cerrado</div>
+      <h1>Arquitectura y Modelo Técnico</h1>
+      <p>Especificaciones base del Núcleo Semilla: escala celular, Regla 6/18, construcción modular en kit y soberanía energética e informática.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <h2>1. El Modelo Colmena y la Regla 6/18</h2>
+      <p>Para evitar tanto la burocracia de los grandes conglomerados como la fragilidad de los proyectos aislados, cada unidad comunitaria se diseña como un organismo celular con límites demográficos claros:</p>
+      <div class="grid">
+        <div class="box">
+          <h3>Escala y Enjambrazón</h3>
+          <p>Arranca con un <strong>Núcleo Semilla de 40 a 50 habitantes</strong> (15 a 20 familias), alcanza su equilibrio operativo entre <strong>100 y 120</strong> y, al llegar a <strong>150</strong>, se replica fundando una nueva aldea hija.</p>
+        </div>
+        <div class="box">
+          <h3>Jornada 6/18</h3>
+          <p><strong>6 horas diarias</strong> dedicadas al esfuerzo productivo real (300 horas-hombre diarias por cada 50 adultos activos). Las <strong>18 horas restantes</strong> se destinan a descanso, familia, deporte, formación técnica y cultura.</p>
+        </div>
+        <div class="box">
+          <h3>Cuatro Sectores Tácticos</h3>
+          <p>La dotación se divide en Producción Primaria y Alimentos (18), Ingeniería/Energía/Mantenimiento (10), Cuidado Humano/Salud/Educación (10) y Reserva Operativa/Construcción (12) con rotación trimestral.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Implantación Bioclimática en Arco Semicircular</h2>
+      <p>Frente al hábitat rural disperso —que encarece tendidos eléctricos, agua y saneamiento—, la aldea se implanta de forma agrupada en un <strong>arco semicircular abierto al norte</strong> (calculado para la latitud de la Provincia de Buenos Aires, ~36° a 38° S):</p>
+      <ul>
+        <li><strong>Espalda convexa al sur:</strong> Actúa como deflector aerodinámico frente a los vientos fríos del sur, Pampero y Sudestada, alojando depósitos y espacios técnicos tapón junto a una cortina forestal cortaviento.</li>
+        <li><strong>Concavidad abierta al norte:</strong> Capta la radiación solar baja del invierno y genera un microclima protegido en la plaza central, reduciendo las pérdidas térmicas globales.</li>
+        <li><strong>Radialidad operativa:</strong> Mantiene las viviendas a menos de 40 metros del nodo técnico central (baterías, inversores, bombeo y servidor local), minimizando caídas de tensión y permitiendo saneamiento cloacal por gravedad.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Módulo Estándar (ME) en Dos Etapas (Flat-Pack)</h2>
+      <p>La célula constructiva unificada mide <strong>6,00 m de largo × 3,00 m de ancho × 2,80 m de alto</strong> (18,00 m² brutos; 16,24 m² netos habitables), con capacidad de acople lateral o apilado en grada de 2 niveles sobre zócalo técnico.</p>
+      <ul>
+        <li><strong>Por qué desarmable (Flat-Pack):</strong> Transportar un módulo armado de 3,00 m de ancho supera el límite vial estándar y mueve mayormente aire. En formato de kit plano (0,85 m de espesor), un único semirremolque estándar traslada entre <strong>4 y 6 módulos completos</strong>, reduciendo el costo de flete entre un 70% y un 80%.</li>
+        <li><strong>Etapa A (Taller base):</strong> Corte, soldadura en plantilla (jigs), pre-corte de paneles aislantes PIR y pre-armado de kits sanitarios y eléctricos.</li>
+        <li><strong>Etapa B (Ensamble en predio):</strong> Descarga con equipo liviano, abulonado estructural Grado 8.8 M16 a torque controlado, cierre de envolvente y montaje sobre apoyos.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Energía, Agua y Cierre de Ciclos</h2>
+      <ul>
+        <li><strong>Microrred off-grid:</strong> Generación solar fotovoltaica con almacenamiento electroquímico en baterías <strong>LiFePO4</strong> (escala de referencia de 100 kWh para el Núcleo Semilla) y respaldo operativo.</li>
+        <li><strong>Agua y saneamiento cerrado:</strong> Captación subterránea y pluvial, potabilización UV, sanitarios secos/biodigestores anaeróbicos y humedales de fitodepuración para recircular nutrientes (NPK) al suelo sin contaminar napas.</li>
+        <li><strong>IA local y telemetría offline:</strong> Procesamiento perimetral (<em>Edge AI</em>), broker <strong>Mosquitto MQTT</strong>, orquestación en <strong>Node-RED</strong> y enlaces de radio (LoRa / VHF) para operar con independencia de la conectividad externa.</li>
+      </ul>
+      <div class="nav-bottom">
+        <a href="index.html" class="btn btn-secondary">← Volver al inicio</a>
+        <a href="cofundadores.html" class="btn">Ir a Convocatoria de Cofundadores →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Fundación Aldea Sustentable (en formación) · Mar del Plata, Provincia de Buenos Aires, Argentina</p>
+  </footer>
+
+</body>
+</html>
